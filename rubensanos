@@ -1,0 +1,5373 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_PuppyCollar</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>doggy collar</label>
+    <description>A restrictive collar designed to mark ownership and submission. Its tight grip reinforces 'puppy' training and the wearer's servile status.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Dog_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Apparel/Dog/DogCollars/DogCollar_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.0</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset>0.15</SlaveSuppressionOffset>
+      <MaxPersonalLieges MayRequire="readyforjeff.RJWPeculiarInstitution">1.0</MaxPersonalLieges>
+    </equippedStatOffsets>
+    <apparel>
+      <slaveApparel>true</slaveApparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Dog/DogCollars/DogCollar</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <defaultOutfitTags>
+        <li>Slave</li>
+      </defaultOutfitTags>
+      <drawData>
+        <defaultData>
+          <layer>48</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>68</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>doggycollared</hediff>
+        <part>Neck</part>
+      </li>
+    </comps>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <displayPriority>176</displayPriority>
+      <researchPrerequisites>
+        <li>PRPuppy</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_kittyCollar</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>kitty collar</label>
+    <description>A decorative collar with an integrated bell that jingles with every movement. Designed to reinforce 'kitty' training and remind the wearer of their pet status through constant auditory feedback.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cat_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Apparel/Cat/CatCollars/CatCollar_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.0</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset>0.15</SlaveSuppressionOffset>
+      <MaxPersonalLieges MayRequire="readyforjeff.RJWPeculiarInstitution">1.0</MaxPersonalLieges>
+    </equippedStatOffsets>
+    <apparel>
+      <slaveApparel>true</slaveApparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Cat/CatCollars/CatCollar</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <defaultOutfitTags>
+        <li>Slave</li>
+      </defaultOutfitTags>
+      <drawData>
+        <defaultData>
+          <layer>48</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>68</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>catcollared</hediff>
+        <part>Neck</part>
+      </li>
+    </comps>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <displayPriority>177</displayPriority>
+      <researchPrerequisites>
+        <li>PRKitten</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_cowCollar</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>cow collar</label>
+    <description>A heavy-duty collar with an integrated cowbell that clangs loudly with every step. Designed to reinforce 'cow' training and objectify the wearer, reinforcing their status as livestock.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cow_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Apparel/Cow/CowCollar/CowCollar_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <techLevel>Industrial</techLevel>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.0</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset>0.15</SlaveSuppressionOffset>
+      <MaxPersonalLieges MayRequire="readyforjeff.RJWPeculiarInstitution">1.0</MaxPersonalLieges>
+    </equippedStatOffsets>
+    <apparel>
+      <slaveApparel>true</slaveApparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Cow/CowCollar/CowCollar</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <defaultOutfitTags>
+        <li>Slave</li>
+      </defaultOutfitTags>
+      <drawData>
+        <defaultData>
+          <layer>48</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>68</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>cowcollared</hediff>
+        <part>Neck</part>
+      </li>
+    </comps>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <displayPriority>178</displayPriority>
+      <researchPrerequisites>
+        <li>PRCow</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_dollcollar</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>doll tag</label>
+    <description>A minimalist collar with an identification number tag. Designed to reinforce 'doll' training and objectify the wearer, reducing them to a numbered possession.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Doll_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Apparel/Doll/DollCollar/DollCollar_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <techLevel>Industrial</techLevel>
+    <stuffCategories>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.0</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset>0.15</SlaveSuppressionOffset>
+      <MaxPersonalLieges MayRequire="readyforjeff.RJWPeculiarInstitution">1.0</MaxPersonalLieges>
+    </equippedStatOffsets>
+    <apparel>
+      <slaveApparel>true</slaveApparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Doll/DollCollar/DollCollar</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <defaultOutfitTags>
+        <li>Slave</li>
+      </defaultOutfitTags>
+      <drawData>
+        <defaultData>
+          <layer>48</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>68</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>dollcollared</hediff>
+        <part>Neck</part>
+      </li>
+    </comps>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <displayPriority>179</displayPriority>
+      <researchPrerequisites>
+        <li>PRDoll</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+        <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_ponycollar</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>pony bridle</label>
+    <description>A leather bridle with integrated bit and reins. Designed to reinforce 'pony' training and facilitate control, marking the wearer as a prized show pony.</description>
+    <graphicData>
+      <texPath>Apparel/Dog/DogCollars/DogCollar_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <costStuffCount>30</costStuffCount>
+    <techLevel>Industrial</techLevel>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>0.18</Mass>
+      <StuffEffectMultiplierArmor>0.0</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2.0</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset>0.20</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <slaveApparel>true</slaveApparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Dog/DogCollars/DogCollar</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+      <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+      <defaultOutfitTags>
+        <li>Slave</li>
+      </defaultOutfitTags>
+      <drawData>
+        <defaultData>
+          <layer>48</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>68</layer>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>ponycollared</hediff>
+        <part>Neck</part>
+      </li>
+    </comps>
+    <colorGenerator Class="ColorGenerator_StandardApparel" />
+    <recipeMaker>
+      <displayPriority>180</displayPriority>
+      <researchPrerequisites>
+        <li>PRPony</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="CowboyHat">
+    <defName>Apparel_katears</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>cat ears</label>
+    <description>A decorative headpiece designed to enhance the wearer's feline identity. The cat ears reinforce 'kitty' training and pet status through humiliation and roleplay.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cat_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Cat/CatEars/CatEarHat_north</texPath>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <costStuffCount>20</costStuffCount>
+    <uiIconScale>1.25</uiIconScale>
+    <statBases>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.40</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.02</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <wornGraphicPath>Apparel/Cat/CatEars/CatEarHat</wornGraphicPath>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>kittenears</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+    <tradeTags>
+      <li>BDSMApparel</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRKitten</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>kittenears</defName>
+    <label>cat ears</label>
+    <description>The cat ears reinforce 'kitty' training and pet identity through continuous humiliation. The aesthetic modification enhances the wearer's role as a submissive pet.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <SexFrequency>0.2</SexFrequency>
+          <Beauty>1</Beauty>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_kitty</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>kittenearsThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>kittenears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveK</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Cat Ears</label>
+        <description>I feel silly wearing these.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>kittenearsThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>kittenears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+    </requiredTraits>
+    <requiredHediffs>
+      <li>HappySlaveK</li>
+    </requiredHediffs>
+    <stages>
+      <li>
+        <label>Cute Ears</label>
+        <description>I look so cute in these!.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>kittenearsThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>kittenears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>MasterDom</li>
+      <li>Rapist</li>
+      <li>MasterDomC</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>Stupid Ears</label>
+        <description>I can't believe I'm wearing these stupid things.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_DogMask</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>dog mask</label>
+    <description>A flexible latex mask designed to transform the wearer into a canine appearance. The mask reinforces 'puppy' training and pet identity through humiliation and objectification.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Dog_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Dog/DogMask/DogMask_east</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.4</Mass>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <Insulation_Cold>1.5</Insulation_Cold>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ToxicEnvironmentResistance>0.1</ToxicEnvironmentResistance>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.05</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Machining</li>
+        <li>PRPuppy</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedMask</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <displayPriority>215</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Chemfuel>25</Chemfuel>
+    </costList>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Dog/DogMask/DogMask</wornGraphicPath>
+      <tags>
+        <li>BDSMApparel</li>
+      </tags>
+      <forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>
+      <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>doggymasked</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_DogMaskF</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>dog mask F</label>
+    <description>A flexible latex mask designed to transform the wearer into a canine appearance. The mask reinforces puppy training and pet identity through humiliation and objectification.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Dog_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Dog/DogMaskF/DogMaskF_east</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.4</Mass>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <Insulation_Cold>1.5</Insulation_Cold>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ToxicEnvironmentResistance>0.1</ToxicEnvironmentResistance>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.05</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Machining</li>
+        <li>PRPuppy</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedMask</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <displayPriority>215</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Chemfuel>25</Chemfuel>
+    </costList>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Dog/DogMaskF/DogMaskF</wornGraphicPath>
+      <tags>
+        <li>BDSMApparel</li>
+      </tags>
+      <forceEyesVisibleForRotations>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+      </forceEyesVisibleForRotations>
+      <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>doggymasked</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>doggymasked</defName>
+    <label>masked</label>
+    <description>The dog mask reminds the pet of their place. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <SexFrequency>0.1</SexFrequency>
+          <Vulnerability>0.1</Vulnerability>
+          <Beauty>1</Beauty>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doggy</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+
+
+  <ThoughtDef>
+    <defName>doggymaskedThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>doggymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveP</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Dog Mask</label>
+        <description>This is not comfortable!</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>doggymaskedThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>doggymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+    </requiredTraits>
+    <requiredHediffs>
+      <li>HappySlaveP</li>
+    </requiredHediffs>
+    <stages>
+      <li>
+        <label>Dog Mask</label>
+        <description>Do I look good master!!??!</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>doggymaskedThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>doggymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>MasterDom</li>
+      <li>Rapist</li>
+      <li>MasterDomC</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>Stupid Mask</label>
+        <description>Get this off me... NOW!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>Apparel_DollMask</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>doll mask</label>
+    <description>A restrictive latex mask with an integrated feeding tube. Designed to reinforce 'doll' training and objectify the wearer, forcing them to eat and breathe through the tube like a doll.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Doll_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Doll/DollMask/DollMask_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>6000</WorkToMake>
+      <Mass>0.4</Mass>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <Insulation_Cold>1.5</Insulation_Cold>
+      <EquipDelay>3.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ToxicEnvironmentResistance>0.1</ToxicEnvironmentResistance>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.15</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Machining</li>
+        <li>PRDoll</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedMask</unfinishedThingDef>
+      <recipeUsers Inherit="False">
+        <li>TableMachining</li>
+      </recipeUsers>
+      <displayPriority>215</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Chemfuel>30</Chemfuel>
+    </costList>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Doll/DollMask/DollMask</wornGraphicPath>
+      <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>BDSMApparel</li>
+      </tags>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>dollymasked</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>dollymasked</defName>
+    <label>mask and feeding tube</label>
+    <description>The mask and feeding tube further remove the doll form their consciousness. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <SexFrequency>0.1</SexFrequency>
+          <Vulnerability>0.1</Vulnerability>
+          <Beauty>1</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <setMax>0</setMax>
+          </li>
+          <li>
+            <capacity>Hearing</capacity>
+            <postFactor>0.5</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doll</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>dollymaskedThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>dollymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveD</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Choking Mask</label>
+        <description>This thing is choking me!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>dollymaskedThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>dollymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+    </requiredTraits>
+    <requiredHediffs>
+      <li>HappySlaveD</li>
+    </requiredHediffs>
+    <stages>
+      <li>
+        <label>Feeding Mask</label>
+        <description>Everything I want to eat has to be forced down my throat. It shouldn't be so hot and yet it is.</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>dollymaskedThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>dollymasked</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>MasterDom</li>
+      <li>Rapist</li>
+      <li>MasterDomC</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>Choking Mask</label>
+        <description>Get this off me NOW!</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="CowboyHat">
+    <defName>Apparel_cowears</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>cow ears</label>
+    <description>A decorative headpiece designed to enhance the wearer's bovine identity. The cow ears reinforce 'cow' training and livestock status through humiliation and objectification.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cow_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Cow/CowEars/CowEars_north</texPath>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <costStuffCount>20</costStuffCount>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>1.25</uiIconScale>
+    <statBases>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.14</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.40</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.02</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <wornGraphicPath>Apparel/Cow/CowEars/CowEars</wornGraphicPath>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>cowears</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+    <tradeTags>
+      <li>BDSMApparel</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRCow</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>cowears</defName>
+    <label>cow ears</label>
+    <description>The cow ears reinforce 'cow' training and livestock identity through continuous humiliation. The aesthetic modification may lead to permanent psychological restructuring.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.3</Vulnerability>
+          <Beauty>1</Beauty>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_cow</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>cowearsThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>cowears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveD</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Dumb Ears</label>
+        <description>I look so dumb in these...</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>cowearsThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>cowears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+    </requiredTraits>
+    <requiredHediffs>
+      <li>HappySlaveD</li>
+    </requiredHediffs>
+    <stages>
+      <li>
+        <label>Cow Ears</label>
+        <description>I hope I get breed like cattle now.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>cowearsThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>cowears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>MasterDom</li>
+      <li>Rapist</li>
+      <li>MasterDomC</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>Not a Cow</label>
+        <description>I am not a dumb cow...</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="CowboyHat">
+    <defName>Apparel_ponyears</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>pony mane</label>
+    <description>A decorative headpiece with flowing mane designed to enhance the wearer's equine identity. The pony mane reinforces 'pony' training and show pony status through visible transformation.</description>
+    <possessionCount>1</possessionCount>
+    <graphicData>
+      <texPath>Apparel/Cat/CatEars/CatEarHat_north</texPath>
+      <drawSize>(0.9, 0.9)</drawSize>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <techLevel>Industrial</techLevel>
+    <uiIconScale>1.25</uiIconScale>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>0.16</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.40</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">0.03</SlaveSuppressionOffset>
+    </equippedStatOffsets>
+    <apparel>
+      <canBeDesiredForIdeo>true</canBeDesiredForIdeo>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <wornGraphicPath>Apparel/Cat/CatEars/CatEarHat</wornGraphicPath>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>ponyears</hediff>
+        <part>Head</part>
+      </li>
+    </comps>
+    <tradeTags>
+      <li>BDSMApparel</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRPony</li>
+      </researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>ponyears</defName>
+    <label>pony mane</label>
+    <description>The pony mane reinforces 'pony' training and equine identity through continuous display. The aesthetic modification enhances the wearer's role as a submissive show pony.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <SexFrequency>0.25</SexFrequency>
+          <Beauty>2</Beauty>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_pony</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>ponyearsThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>ponyears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlavePony</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Pony Mane</label>
+        <description>I look ridiculous wearing this.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ponyearsThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>ponyears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+    </requiredTraits>
+    <requiredHediffs>
+      <li>HappySlavePony</li>
+    </requiredHediffs>
+    <stages>
+      <li>
+        <label>Beautiful Mane</label>
+        <description>I look like a prize pony! Master will be so proud!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>ponyearsThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>ponyears</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <requiredTraits>
+      <li>MasterDom</li>
+      <li>Rapist</li>
+      <li>MasterDomC</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>Ridiculous Mane</label>
+        <description>I'm not some beast of burden...</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>
+
+
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_Paddle</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>paddle</label>
+    <description>A wooden paddle designed for corporal punishment. Its use reinforces 'puppy' training through physical discipline and conditioning.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Dog_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Weapons/Paddle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Woody</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRPuppy</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-300</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>flat side</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>PuppyPaddle</li>
+        </capacities>
+        <power>1.5</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_LightPaddle</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>light paddle</label>
+    <description>A lightweight paddle with a cushioned surface for gentler discipline. Designed for 'kitty' training and conditioning through controlled punishment.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cat_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Weapons/LightPaddle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Woody</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRKitten</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-310</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>flat side</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>KittyPaddle</li>
+        </capacities>
+        <power>1</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_CowCrop</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>riding crop</label>
+    <description>A flexible riding crop designed for corporal discipline. Its sting reinforces 'cow' training through sharp, precise punishment.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cow_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Weapons/Crop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Leathery</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRCow</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-310</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>end</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>CowCrop</li>
+        </capacities>
+        <power>1.8</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_DollWhip</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>whip</label>
+    <description>A multi-stranded whip designed for intense corporal punishment. Its use reinforces 'doll' training through sharp, stinging discipline.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Doll_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Weapons/Whip</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Leathery</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRDoll</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-310</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>tip</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>BDSMWhipping</li>
+        </capacities>
+        <power>2</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_Cane</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>cane</label>
+    <description>A rigid cane designed for harsh corporal punishment. Its use reinforces 'doll' training through intense, focused discipline.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Doll_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Weapons/Cane</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Woody</li>
+      <li>Metallic</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRDoll</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-310</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>BDSMCanning</li>
+        </capacities>
+        <power>2.8</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+
+      <ThingDef ParentName="BaseMeleeWeapon_Blunt">
+    <defName>BDSM_PonyCrop</defName>
+    <generateCommonality>0.01</generateCommonality>
+    <label>pony crop</label>
+    <description>A stiff training crop designed for pony training and performance discipline. Its sharp strikes reinforce 'pony' training through motivation and correction.</description>
+    <graphicData>
+      <texPath>Weapons/Crop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <techLevel>Industrial</techLevel>
+    <weaponTags>
+      <li>BDSMTool</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>1200</WorkToMake>
+      <Mass>2</Mass>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Leathery</li>
+      <li>Woody</li>
+    </stuffCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PRPony</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>CraftingSpot</li>
+      </recipeUsers>
+      <displayPriority>-310</displayPriority>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>tip</label>
+        <labelUsedInLogging>false</labelUsedInLogging>
+        <capacities>
+          <li>PonyCropStrike</li>
+        </capacities>
+        <power>2.2</power>
+        <cooldownTime>2</cooldownTime>
+        <chanceFactor>200</chanceFactor>
+      </li>
+    </tools>
+  </ThingDef>
+</Defs><?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--Bodypart structure-->
+  <!--Torso
+     ├─ Neck
+     │   └─ Head
+     │       ├─ Brain
+     │       └─ Jaw
+     ├─ Left Shoulder
+     │   └─ Left Arm → Left Hand → Fingers
+     ├─ Right Shoulder ...
+     ├─ Spine
+     └─ Internal Organs (Heart, Lungs, Stomach, etc.)
+ -->
+
+  <!-- Pet Training Reinforcement Implants -->
+
+  <!-- Puppy Reinforcement Implant (Brain) -->
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PetReinforcementPuppyBrain</defName>
+    <label>puppy reinforcement implant</label>
+    <labelNoun>a puppy reinforcement implant</labelNoun>
+    <description>An advanced neural implant that reinforces puppy training by stimulating reward centers in the brain and suppressing resistance. It provides constant positive reinforcement to maintain puppy behavior patterns.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementPuppyBrain</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PetReinforcementPuppyBrain</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.15</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.2</MentalBreakThreshold>
+          <Vulnerability>0.15</Vulnerability>
+          <SexFrequency>0.25</SexFrequency>
+          <Fertility>0.3</Fertility>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.95</setMax>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.8</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doggy</hediff>
+        <severity>0.03</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>PetReinforcementPuppyBrain</defName>
+    <label>puppy reinforcement implant</label>
+    <description>A sophisticated neural implant designed to reinforce puppy training behaviors. It uses micro-stimulators to reward compliant behavior and suppress resistance, making the subject more receptive to puppy training methods.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>InstallPetReinforcementPuppyBrain</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <Plasteel>12</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Gold>5</Gold>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <statBases>
+      <Mass>0.5</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallPetReinforcementPuppyBrain</defName>
+    <label>install puppy reinforcement implant</label>
+    <description>Install a puppy reinforcement implant in the brain.</description>
+    <jobString>Installing puppy reinforcement implant.</jobString>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementPuppyBrain</ThingDef>
+      <HediffDef>PetReinforcementPuppyBrain</HediffDef>
+    </descriptionHyperlinks>
+    <researchPrerequisite>Bionics</researchPrerequisite>
+
+    <workAmount>1200</workAmount>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+
+    <skillRequirements>
+      <Medicine>10</Medicine>
+    </skillRequirements>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PetReinforcementPuppyBrain</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PetReinforcementPuppyBrain</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PetReinforcementPuppyBrain</addsHediff>
+  </RecipeDef>
+
+  <!-- Kitty Reinforcement Implant (Brain) -->
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PetReinforcementKittyBrain</defName>
+    <label>kitty reinforcement implant</label>
+    <labelNoun>a kitty reinforcement implant</labelNoun>
+    <description>An advanced neural implant that reinforces kitty training by enhancing sensory pleasure responses and reducing inhibitions. It encourages graceful, playful behavior patterns typical of trained kitties.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementKittyBrain</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PetReinforcementKittyBrain</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.15</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.15</MentalBreakThreshold>
+          <Vulnerability>0.2</Vulnerability>
+          <SexFrequency>0.4</SexFrequency>
+          <PawnBeauty>0.3</PawnBeauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.85</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_kitty</hediff>
+        <severity>0.03</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>PetReinforcementKittyBrain</defName>
+    <label>kitty reinforcement implant</label>
+    <description>A sophisticated neural implant designed to reinforce kitty training behaviors. It enhances sensory pleasure responses and reduces social inhibitions, encouraging the graceful and playful behavior patterns of trained kitties.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cat_WikiEntry</HediffDef>
+      <RecipeDef>InstallPetReinforcementKittyBrain</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <Plasteel>12</Plasteel>
+      <ComponentSpacer>3</ComponentSpacer>
+      <Gold>5</Gold>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <statBases>
+      <Mass>0.5</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallPetReinforcementKittyBrain</defName>
+    <label>install kitty reinforcement implant</label>
+    <description>Install a kitty reinforcement implant in the brain.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementKittyBrain</ThingDef>
+      <HediffDef>PetReinforcementKittyBrain</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing kitty reinforcement implant.</jobString>
+    <researchPrerequisite>Bionics</researchPrerequisite>
+
+    <workAmount>1200</workAmount>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+
+    <skillRequirements>
+      <Medicine>10</Medicine>
+    </skillRequirements>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PetReinforcementKittyBrain</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PetReinforcementKittyBrain</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PetReinforcementKittyBrain</addsHediff>
+  </RecipeDef>
+
+  <!-- Cow Reinforcement Implant (Torso) -->
+
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PetReinforcementCowTorso</defName>
+    <label>cow reinforcement implant</label>
+    <labelNoun>a cow reinforcement implant</labelNoun>
+    <description>An advanced torso implant that reinforces cow training by enhancing productivity hormones and reducing mental resistance. It promotes docile, productive behavior patterns suitable for trained cows.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cow_WikiEntry</HediffDef>
+      <ThingDef>PetReinforcementCowTorso</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PetReinforcementCowTorso</spawnThingOnRemoved>
+
+
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.25</MentalBreakThreshold>
+          <Vulnerability>0.3</Vulnerability>
+          <SexFrequency>0.2</SexFrequency>
+          <Fertility>0.4</Fertility>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.92</setMax>
+          </li>
+
+          <li>
+            <capacity>Consciousness</capacity>            <!--We cannot implement the torso as a replace body part, it will detach arms, legs, head and more.-->
+            <postFactor>1.2</postFactor>            <!--Instead we need to add the part efficiency as a hediff, consciousness is the equivalent to torso efficiency-->
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.75</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_cow</hediff>
+        <severity>0.03</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>PetReinforcementCowTorso</defName>
+    <label>cow reinforcement implant</label>
+    <description>A sophisticated torso implant designed to reinforce cow training behaviors. It enhances productivity hormones and reduces mental resistance, promoting the docile and productive behavior patterns of trained cows.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>InstallPetReinforcementCowTorso</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Gold>8</Gold>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <statBases>
+      <Mass>2</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">    <!--We dont want to replace the torso, that detaches genitals (and arms, legs if we have more bionics)-->
+    <defName>InstallPetReinforcementCowTorso</defName>
+    <label>install cow reinforcement implant</label>
+    <description>Install a cow reinforcement implant in the torso.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementCowTorso</ThingDef>
+      <HediffDef>PetReinforcementCowTorso</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing cow reinforcement implant.</jobString>
+    <researchPrerequisite>Bionics</researchPrerequisite>
+
+    <workAmount>1200</workAmount>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+
+    <skillRequirements>
+      <Medicine>10</Medicine>
+    </skillRequirements>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PetReinforcementCowTorso</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PetReinforcementCowTorso</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Torso</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PetReinforcementCowTorso</addsHediff>
+  </RecipeDef>
+
+  <!-- Doll Reinforcement Implant (Brain) -->
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PetReinforcementDollBrain</defName>
+    <label>doll reinforcement implant</label>
+    <labelNoun>a doll reinforcement implant</labelNoun>
+    <description>An advanced neural implant that reinforces doll training by suppressing higher brain functions and enhancing pain tolerance. It creates the empty, compliant mental state required for perfect doll behavior.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Doll_WikiEntry</HediffDef>
+      <ThingDef>PetReinforcementDollBrain</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PetReinforcementDollBrain</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.1</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.3</MentalBreakThreshold>
+          <Vulnerability>0.4</Vulnerability>
+          <SexFrequency>0.3</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.6</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doll</hediff>
+        <severity>0.03</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>PetReinforcementDollBrain</defName>
+    <label>doll reinforcement implant</label>
+    <description>A sophisticated neural implant designed to reinforce doll training behaviors. It suppresses higher brain functions while enhancing pain tolerance, creating the empty and compliant mental state required for perfect doll behavior.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>InstallPetReinforcementDollBrain</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <Plasteel>18</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <Gold>10</Gold>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <statBases>
+      <Mass>0.8</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallPetReinforcementDollBrain</defName>
+    <label>install doll reinforcement implant</label>
+    <description>Install a doll reinforcement implant in the brain.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementDollBrain</ThingDef>
+      <HediffDef>PetReinforcementDollBrain</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing doll reinforcement implant.</jobString>
+    <researchPrerequisite>Bionics</researchPrerequisite>
+
+    <workAmount>1200</workAmount>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+
+    <skillRequirements>
+      <Medicine>10</Medicine>
+    </skillRequirements>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PetReinforcementDollBrain</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PetReinforcementDollBrain</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Brain</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PetReinforcementDollBrain</addsHediff>
+  </RecipeDef>
+
+  <!-- Pony Reinforcement Implant (Torso - Spine) -->
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>PetReinforcementPonySpine</defName>
+    <label>pony reinforcement implant</label>
+    <labelNoun>a pony reinforcement implant</labelNoun>
+    <description>An advanced spinal augmentation that reinforces pony training by enhancing posture control and endurance. It provides constant biofeedback to maintain proper pony form and gait.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementPonySpine</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PetReinforcementPonySpine</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.20</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>0.15</MentalBreakThreshold>
+          <SexFrequency>0.3</SexFrequency>
+          <Beauty>0.2</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.15</postFactor>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_pony</hediff>
+        <severity>0.03</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>PetReinforcementPonySpine</defName>
+    <label>pony reinforcement implant</label>
+    <description>A sophisticated spinal implant designed to reinforce pony training behaviors. It uses micro-actuators and bio-sensors to maintain proper posture and gait, making the subject more receptive to pony training methods and enhancing performance.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>InstallPetReinforcementPonySpine</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+      <Gold>3</Gold>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardHighFreq</li>
+    </thingSetMakerTags>
+    <statBases>
+      <Mass>0.9</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>InstallPetReinforcementPonySpine</defName>
+    <label>install pony reinforcement implant</label>
+    <description>Install a pony reinforcement implant in the spine.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PetReinforcementPonySpine</ThingDef>
+      <HediffDef>PetReinforcementPonySpine</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pony reinforcement implant.</jobString>
+    <researchPrerequisite>Bionics</researchPrerequisite>
+
+    <workAmount>1500</workAmount>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+
+    <skillRequirements>
+      <Medicine>9</Medicine>
+    </skillRequirements>
+
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PetReinforcementPonySpine</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PetReinforcementPonySpine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PetReinforcementPonySpine</addsHediff>
+  </RecipeDef>
+
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <DamageDef>
+    <defName>Spank</defName>
+    <label>spank</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by spanking.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>BDSMBruise</hediff>
+    <hediffSkin>BDSMBruise</hediffSkin>
+    <hediffSolid>BDSMBruise</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>PuppyPaddle</defName>
+    <label>paddle</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>PaddleSpank</defName>
+    <requiredCapacity>PuppyPaddle</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>Spank</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>BDSMBruise</defName>
+    <label>spank welt</label>
+    <labelNoun>a spanking welt</labelNoun>
+    <description>A welt left from corporal punishment with a paddle.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>kissed better</labelTendedWell>
+        <labelTendedWellInner>kissed better</labelTendedWellInner>
+        <labelSolidTendedWell>kissed better</labelSolidTendedWell>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doggy</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.0025</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00425</averagePainPerSeverityPermanent>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Spanked off</destroyedLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>LightSpank</defName>
+    <label>spank</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by spanking.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>BDSMSlightBruise</hediff>
+    <hediffSkin>BDSMSlightBruise</hediffSkin>
+    <hediffSolid>BDSMSlightBruise</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>KittyPaddle</defName>
+    <label>light paddle</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>LightPaddleSpank</defName>
+    <requiredCapacity>KittyPaddle</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>LightSpank</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>BDSMSlightBruise</defName>
+    <label>light welt</label>
+    <labelNoun>a spanking welt</labelNoun>
+    <description>A welt left from light corporal punishment with a padded paddle.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>kissed better</labelTendedWell>
+        <labelTendedWellInner>kissed better</labelTendedWellInner>
+        <labelSolidTendedWell>kissed better</labelSolidTendedWell>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_kitty</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.001</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00225</averagePainPerSeverityPermanent>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Spanked off</destroyedLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>Croplash</defName>
+    <label>lash</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by spanking.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>BDSMCropBruise</hediff>
+    <hediffSkin>BDSMCropBruise</hediffSkin>
+    <hediffSolid>BDSMCropBruise</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>CowCrop</defName>
+    <label>cow crop</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>Cowlash</defName>
+    <requiredCapacity>CowCrop</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>Croplash</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>BDSMCropBruise</defName>
+    <label>light lash</label>
+    <labelNoun>a lash welt</labelNoun>
+    <description>A welt left from corporal punishment with a riding crop.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>kissed better</labelTendedWell>
+        <labelTendedWellInner>kissed better</labelTendedWellInner>
+        <labelSolidTendedWell>kissed better</labelSolidTendedWell>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_cow</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.03</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00625</averagePainPerSeverityPermanent>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Spanked off</destroyedLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>Whiplash</defName>
+    <label>lash</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by spanking.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>LashScratch</hediff>
+    <hediffSkin>LashScratch</hediffSkin>
+    <hediffSolid>LashScratch</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>BDSMWhipping</defName>
+    <label>whip</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>DollWhip</defName>
+    <requiredCapacity>BDSMWhipping</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>Whiplash</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>LashScratch</defName>
+    <label>whip mark</label>
+    <labelNoun>a whip mark</labelNoun>
+    <description>A scratch or tear left by a whip.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>bandaged</labelTendedWell>
+        <labelTendedWellInner>sutured</labelTendedWellInner>
+        <labelSolidTendedWell>set</labelSolidTendedWell>
+      </li>
+      <li Class="HediffCompProperties_Infecter">
+        <infectionChance>0.05</infectionChance>
+      </li>
+      <li Class="HediffCompProperties_GetsPermanent">
+        <permanentLabel>whip scar</permanentLabel>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doll</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.0155</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00825</averagePainPerSeverityPermanent>
+      <bleedRate>0.01</bleedRate>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Whipped off</destroyedLabel>
+      <destroyedOutLabel>Whipped out</destroyedOutLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>Canewelt</defName>
+    <label>large welt</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by spanking.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>CaneBruise</hediff>
+    <hediffSkin>CaneBruise</hediffSkin>
+    <hediffSolid>CaneBruise</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>BDSMCanning</defName>
+    <label>cane</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>DollCane</defName>
+    <requiredCapacity>BDSMCanning</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>Canewelt</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>CaneBruise</defName>
+    <label>cane bruise</label>
+    <labelNoun>a cane bruise</labelNoun>
+    <description>A large bruise left by a cane.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>bandaged</labelTendedWell>
+        <labelTendedWellInner>bandaged</labelTendedWellInner>
+        <labelSolidTendedWell>bandaged</labelSolidTendedWell>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doll</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.13</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.00925</averagePainPerSeverityPermanent>
+      <canMerge>false</canMerge>
+      <bleedRate>0.005</bleedRate>
+      <destroyedLabel>Disciplined</destroyedLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>PonyCrop</defName>
+    <label>crop strike</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by discipline.</deathMessage>
+    <armorCategory>Blunt</armorCategory>
+    <hediff>BDSMPonyCropBruise</hediff>
+    <hediffSkin>BDSMPonyCropBruise</hediffSkin>
+    <hediffSolid>BDSMPonyCropBruise</hediffSolid>
+  </DamageDef>
+
+  <ToolCapacityDef>
+    <defName>PonyCropStrike</defName>
+    <label>pony crop</label>
+  </ToolCapacityDef>
+
+  <ManeuverDef>
+    <defName>PonyCropLash</defName>
+    <requiredCapacity>PonyCropStrike</requiredCapacity>
+    <verb>
+      <verbClass>Verb_MeleeAttackDamage</verbClass>
+      <meleeDamageDef>PonyCrop</meleeDamageDef>
+    </verb>
+    <logEntryDef>MeleeAttack</logEntryDef>
+    <combatLogRulesHit>Maneuver_Smash_MeleeHit</combatLogRulesHit>
+    <combatLogRulesDeflect>Maneuver_Smash_MeleeDeflect</combatLogRulesDeflect>
+    <combatLogRulesMiss>Maneuver_Smash_MeleeMiss</combatLogRulesMiss>
+    <combatLogRulesDodge>Maneuver_Smash_MeleeDodge</combatLogRulesDodge>
+  </ManeuverDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>BDSMPonyCropBruise</defName>
+    <label>crop welt</label>
+    <labelNoun>a crop welt</labelNoun>
+    <description>A stinging welt left from training with a pony crop.</description>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>kissed better</labelTendedWell>
+        <labelTendedWellInner>kissed better</labelTendedWellInner>
+        <labelSolidTendedWell>kissed better</labelSolidTendedWell>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_pony</hediff>
+        <severity>0.001</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>30000</interval>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.035</painPerSeverity>
+      <averagePainPerSeverityPermanent>0.0065</averagePainPerSeverityPermanent>
+      <canMerge>false</canMerge>
+      <destroyedLabel>Disciplined</destroyedLabel>
+    </injuryProps>
+  </HediffDef><?xml version="1.0" encoding="utf-8" ?>
+ </Defs>
+                                                                                                                       
+<Defs>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>KibbleP</defName>
+    <label>Dog Food</label>
+    <description>Specialized nutrition pellets formulated from mixed protein and vegetable sources. Designed for 'puppy' training and behavioral conditioning protocols. While technically edible by humans, it is unpalatable and psychologically degrading.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Dog_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>Foods</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Food/DogFood</texPath>
+    </graphicData>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <statBases>
+      <MarketValue>1.1</MarketValue>
+      <Mass>0.015</Mass>
+      <Nutrition>0.05</Nutrition>
+      <FoodPoisonChanceFixedHuman>0</FoodPoisonChanceFixedHuman>
+    </statBases>
+    <ingestible>
+      <foodType>Kibble</foodType>
+      <preferability>RawBad</preferability>
+      <tasteThought>AteKibbleP</tasteThought>
+      <optimalityOffsetHumanlikes>-30</optimalityOffsetHumanlikes>
+      <optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>pet_doggy</hediffDef>
+          <severity>0.01</severity>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <performMergeCompatibilityChecks>false</performMergeCompatibilityChecks>
+        <noIngredientsFoodKind>Meat</noIngredientsFoodKind>
+      </li>
+    </comps>
+    <allowedArchonexusCount>200</allowedArchonexusCount>
+  </ThingDef>
+
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>KibbleK</defName>
+    <label>Cat Food</label>
+    <description>Specialized nutrition pellets formulated from mixed protein and vegetable sources. Designed for 'kitty' training and behavioral conditioning protocols. While technically edible by humans, it is unpalatable and psychologically degrading.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cat_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>Foods</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Food/CatFood</texPath>
+    </graphicData>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <statBases>
+      <MarketValue>1.1</MarketValue>
+      <Mass>0.015</Mass>
+      <Nutrition>0.05</Nutrition>
+      <FoodPoisonChanceFixedHuman>0</FoodPoisonChanceFixedHuman>
+    </statBases>
+    <ingestible>
+      <foodType>Kibble</foodType>
+      <preferability>RawBad</preferability>
+      <tasteThought>AteKibbleK</tasteThought>
+      <optimalityOffsetHumanlikes>-30</optimalityOffsetHumanlikes>
+      <optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>pet_kitty</hediffDef>
+          <severity>0.01</severity>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <performMergeCompatibilityChecks>false</performMergeCompatibilityChecks>
+        <noIngredientsFoodKind>Meat</noIngredientsFoodKind>
+      </li>
+    </comps>
+    <allowedArchonexusCount>200</allowedArchonexusCount>
+  </ThingDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>KibbleC</defName>
+    <label>Nutrient Hay</label>
+    <description>Nutrient-enhanced forage supplement infused with protein and mineral additives. Despite the nutritional improvements, it retains the taste and texture of basic hay. Designed for 'cow' training and behavioral conditioning protocols.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Cow_WikiEntry</HediffDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>Foods</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Food/CowFood</texPath>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <statBases>
+      <MarketValue>1.1</MarketValue>
+      <Mass>0.015</Mass>
+      <Nutrition>0.05</Nutrition>
+      <FoodPoisonChanceFixedHuman>0</FoodPoisonChanceFixedHuman>
+    </statBases>
+    <ingestible>
+      <foodType>Kibble</foodType>
+      <preferability>RawBad</preferability>
+      <tasteThought>AteKibbleC</tasteThought>
+      <optimalityOffsetHumanlikes>-30</optimalityOffsetHumanlikes>
+      <optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>pet_cow</hediffDef>
+          <severity>0.01</severity>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <performMergeCompatibilityChecks>false</performMergeCompatibilityChecks>
+        <noIngredientsFoodKind>Meat</noIngredientsFoodKind>
+      </li>
+    </comps>
+    <allowedArchonexusCount>200</allowedArchonexusCount>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>Make_KibbleP</defName>
+    <label>make puppy food</label>
+    <description>Process raw meat and plant materials into specialized nutrition pellets.</description>
+    <jobString>Making pet food.</jobString>
+    <workAmount>450</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <KibbleP>50</KibbleP>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+    <workSkill>Cooking</workSkill>
+    <researchPrerequisites>
+      <li>PRPuppy</li>
+    </researchPrerequisites>
+    <recipeUsers Inherit="False">
+      <li>TableButcher</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Make_KibbleK</defName>
+    <label>make kitty food</label>
+    <description>Process raw meat and plant materials into specialized nutrition pellets.</description>
+    <jobString>Making pet food.</jobString>
+    <workAmount>450</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>greens</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <KibbleK>50</KibbleK>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+    <workSkill>Cooking</workSkill>
+    <researchPrerequisites>
+      <li>PRKitten</li>
+    </researchPrerequisites>
+    <recipeUsers Inherit="False">
+      <li>TableButcher</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>Make_KibbleHay</defName>
+    <label>make cow hay</label>
+    <description>Make human edible hay by combining raw meat and hay, increasing its nutrition.</description>
+    <jobString>Making cow food.</jobString>
+    <workAmount>450</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>protein</customSummary>
+          <categories>
+            <li>MeatRaw</li>
+            <li>AnimalProductRaw</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>hay</customSummary>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <KibbleC>50</KibbleC>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+    <workSkill>Cooking</workSkill>
+    <researchPrerequisites>
+      <li>PRCow</li>
+    </researchPrerequisites>
+    <recipeUsers Inherit="False">
+      <li>TableButcher</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <ThingDef ParentName="OrganicProductBase">
+    <defName>KibblePony</defName>
+    <label>Pony Oats</label>
+    <description>Processed oat and grain mixture supplemented with molasses and vitamin additives. Designed for 'pony' training and endurance conditioning protocols. While technically edible by humans, consuming animal feed is degrading and unpalatable.</description>
+    <thingCategories>
+      <li>Foods</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Food/CatFood</texPath>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <statBases>
+      <MarketValue>1.3</MarketValue>
+      <Mass>0.018</Mass>
+      <Nutrition>0.05</Nutrition>
+      <FoodPoisonChanceFixedHuman>0</FoodPoisonChanceFixedHuman>
+    </statBases>
+    <ingestible>
+      <foodType>Kibble</foodType>
+      <preferability>RawBad</preferability>
+      <tasteThought>AteKibblePony</tasteThought>
+      <optimalityOffsetHumanlikes>-30</optimalityOffsetHumanlikes>
+      <optimalityOffsetFeedingAnimals>-100</optimalityOffsetFeedingAnimals>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>RawVegetable_Eat</ingestSound>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>pet_pony</hediffDef>
+          <severity>0.01</severity>
+          <divideByBodySize>true</divideByBodySize>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <performMergeCompatibilityChecks>false</performMergeCompatibilityChecks>
+        <noIngredientsFoodKind>Meat</noIngredientsFoodKind>
+      </li>
+    </comps>
+    <allowedArchonexusCount>200</allowedArchonexusCount>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>Make_KibblePony</defName>
+    <label>make pony oats</label>
+    <description>Process oats and grains into specialized nutrition mixture with molasses.</description>
+    <jobString>Making pony feed.</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <ingredients>
+      <li>
+        <filter>
+          <customSummary>grains</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+          <thingDefs>
+            <li>Hay</li>
+          </thingDefs>
+        </filter>
+        <count>1.5</count>
+      </li>
+      <li>
+        <filter>
+          <customSummary>sweetener</customSummary>
+          <categories>
+            <li>PlantFoodRaw</li>
+          </categories>
+        </filter>
+        <count>0.5</count>
+      </li>
+    </ingredients>
+    <products>
+      <KibblePony>50</KibblePony>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>Hay</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Foods</li>
+      </categories>
+      <disallowedCategories>
+        <li>EggsFertilized</li>
+      </disallowedCategories>
+      <disallowedThingDefs>
+        <li>InsectJelly</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+    <workSkill>Cooking</workSkill>
+    <researchPrerequisites>
+      <li>PRPony</li>
+    </researchPrerequisites>
+    <recipeUsers Inherit="False">
+      <li>TableButcher</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>
+
+
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef>
+    <defName>seeingpuppy</defName>
+    <label>seeing puppy</label>
+    <description>This puppy is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0.2</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+        <statOffsets>
+          <SexFrequency>0.2</SexFrequency>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>seeingcat</defName>
+    <label>seeing kitty</label>
+    <description>This kitty is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0.2</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+        <statOffsets>
+          <SexFrequency>0.4</SexFrequency>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>seeingcow</defName>
+    <label>seeing cow</label>
+    <description>This cow is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0.2</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+        <statOffsets>
+          <SexFrequency>0.2</SexFrequency>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>seeingdoll</defName>
+    <label>seeing doll</label>
+    <description>This doll is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0.2</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+        <statOffsets>
+          <SexFrequency>0.2</SexFrequency>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>seeingpony</defName>
+    <label>seeing pony</label>
+    <description>This pony is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0.2</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+        <statOffsets>
+          <SexFrequency>0.3</SexFrequency>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>false</showRemainingTime>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <HediffDef>
+    <defName>pet_doggy</defName>
+    <label>dogification training</label>
+    <description>Dogification training renders a pawn simple, happy, and fuckable. Can be renforced with diet, apparel, or implants. Will fade with time if not reinforced. Primary increase is fertility.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <maxSeverity>1.5</maxSeverity>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <stages>
+        <li>
+            <label>just started</label>
+        </li>
+      <li>
+        <label>resisting aggressively</label>
+        <minSeverity>0.1</minSeverity>
+        <socialFightChanceFactor>3</socialFightChanceFactor>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <Vulnerability>-0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resisting passively</label>
+        <minSeverity>0.2</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.5</MentalBreakThreshold>
+          <Vulnerability>-0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance breaking</label>
+        <minSeverity>0.3</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance broken</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.2</Vulnerability>
+          <Fertility>0.4</Fertility>
+        </statOffsets>
+        </li>
+        <li>
+        <label>learning</label>
+        <minSeverity>0.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.3</Vulnerability>
+          <SexFrequency>0.3</SexFrequency>
+          <Fertility>0.6</Fertility>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.98</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>embracing role</label>
+        <minSeverity>0.6</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.6</Vulnerability>
+          <SexFrequency>0.6</SexFrequency>
+          <Fertility>1</Fertility>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>forgetting humanity</label>
+        <minSeverity>0.8</minSeverity>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>0.8</Vulnerability>
+          <SexFrequency>0.8</SexFrequency>
+          <Fertility>1.2</Fertility>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.94</setMax>
+          </li>
+        </capMods>
+        </li>
+        <li>
+        <label>fully trained</label>
+        <minSeverity>1</minSeverity>
+        <painFactor>0.8</painFactor>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <blocksInspirations>true</blocksInspirations>
+        <opinionOfOthersFactor>5</opinionOfOthersFactor>
+        <disablesNeeds>
+          <li>Comfort</li>
+          <li>Beauty</li>
+        </disablesNeeds>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>ManualSkilled</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <ComfyTemperatureMax>12</ComfyTemperatureMax>
+          <ComfyTemperatureMin>-12</ComfyTemperatureMin>
+          <Vulnerability>1</Vulnerability>
+          <SexFrequency>1</SexFrequency>
+          <Fertility>1.5</Fertility>
+          <PawnBeauty>1</PawnBeauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.9</setMax>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.5</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01</severityPerDay>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
+        <hediffsAtSeverities>
+          <HappySlaveP>1~2</HappySlaveP>
+          <AnimalMind>1~2</AnimalMind>
+        </hediffsAtSeverities>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>doggycollared</defName>
+    <label>collared</label>
+    <description>The dog collar remind this pet of their place. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doggy</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HappySlaveP</defName>
+    <label>happy puppy</label>
+    <description>This puppy is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveHediffsInRange">
+        <range>10</range>
+        <hideMoteWhenNotDrafted>true</hideMoteWhenNotDrafted>
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>true</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetColonists>true</onlyTargetColonists>
+        </targetingParameters>
+        <hediff>seeingpuppy</hediff>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>pet_kitty</defName>
+    <label>catification training</label>
+    <description>Catification training renders a pawn sassy, sweet, and fuckable. Can be reinforced with diet, apparel, or implants. Will fade with time if not reinforced. Primary stat is Sex Frequency, not as submisive or pain tolerant as other pets.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <maxSeverity>1.5</maxSeverity>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <stages>
+      <li>
+        <label>just started</label>
+      </li>
+      <li>
+        <label>resisting aggressively</label>
+        <minSeverity>0.1</minSeverity>
+        <socialFightChanceFactor>3</socialFightChanceFactor>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <Vulnerability>-0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resisting passively</label>
+        <minSeverity>0.2</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.5</MentalBreakThreshold>
+          <Vulnerability>-0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance breaking</label>
+        <minSeverity>0.3</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance broken</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>learning</label>
+        <minSeverity>0.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.3</Vulnerability>
+          <SexFrequency>0.8</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.98</setMax>
+          </li>
+        </capMods>
+        </li>
+        <li>
+        <label>embracing role</label>
+        <minSeverity>0.6</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.6</Vulnerability>
+          <SexFrequency>2</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>forgetting humanity</label>
+        <minSeverity>0.8</minSeverity>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>0.8</Vulnerability>
+          <SexFrequency>3</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.94</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>fully trained</label>
+        <minSeverity>1</minSeverity>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <blocksInspirations>true</blocksInspirations>
+        <opinionOfOthersFactor>1.2</opinionOfOthersFactor>
+        <disablesNeeds>
+          <li>Outdoors</li>
+        </disablesNeeds>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>ManualSkilled</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <ComfyTemperatureMax>10</ComfyTemperatureMax>
+          <ComfyTemperatureMin>-10</ComfyTemperatureMin>
+          <Vulnerability>1</Vulnerability>
+          <SexFrequency>4</SexFrequency>
+          <PawnBeauty>2</PawnBeauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.93</setMax>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.7</postFactor>
+          </li>
+        </capMods>
+        </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01</severityPerDay>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
+        <hediffsAtSeverities>
+          <HappySlaveK>1~1.999</HappySlaveK>
+          <AnimalMind>1~1.999</AnimalMind>
+        </hediffsAtSeverities>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HappySlaveK</defName>
+    <label>happy kitty</label>
+    <description>This kitty is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveHediffsInRange">
+        <range>12</range>
+        <hideMoteWhenNotDrafted>true</hideMoteWhenNotDrafted>
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>true</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetColonists>true</onlyTargetColonists>
+        </targetingParameters>
+        <hediff>seeingcat</hediff>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>catcollared</defName>
+    <label>collared</label>
+    <description>The cat collar reminds this pet of their place. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_kitty</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>pet_cow</defName>
+    <label>cowification training</label>
+    <description>Cowification training renders a pawn dumb, productive, and fuckable. Can be renforced with diet, apparel, or implants. Will fade with time if not reinforced. (milk production increase requires equal milking)</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <maxSeverity>1.5</maxSeverity>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <stages>
+      <li>
+        <label>just started</label>
+      </li>
+      <li>
+        <label>resisting aggressively</label>
+        <minSeverity>0.1</minSeverity>
+        <socialFightChanceFactor>3</socialFightChanceFactor>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <Vulnerability>-0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resisting passively</label>
+        <minSeverity>0.2</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.5</MentalBreakThreshold>
+          <Vulnerability>-0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance breaking</label>
+        <minSeverity>0.3</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance broken</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.2</Vulnerability>
+        </statOffsets>
+        </li>
+        <li>
+        <label>learning</label>
+        <minSeverity>0.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.3</Vulnerability>
+          <SexFrequency>0.3</SexFrequency>
+          <EM_Milk_Amount_Factor MayRequire="akaster.equalmilking">0.2</EM_Milk_Amount_Factor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.98</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>embracing role</label>
+        <minSeverity>0.6</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.6</Vulnerability>
+          <SexFrequency>0.6</SexFrequency>
+          <EM_Milk_Amount_Factor MayRequire="akaster.equalmilking">0.5</EM_Milk_Amount_Factor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>forgetting humanity</label>
+        <minSeverity>0.8</minSeverity>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>0.8</Vulnerability>
+          <SexFrequency>0.8</SexFrequency>
+          <EM_Milk_Amount_Factor MayRequire="akaster.equalmilking">1</EM_Milk_Amount_Factor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.94</setMax>
+          </li>
+        </capMods>
+        </li>
+        <li>
+        <label>fully trained</label>
+        <minSeverity>1</minSeverity>
+        <painFactor>0.8</painFactor>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <blocksInspirations>true</blocksInspirations>
+        <opinionOfOthersFactor>8</opinionOfOthersFactor>
+        <disablesNeeds>
+          <li>Comfort</li>
+          <li>Beauty</li>
+        </disablesNeeds>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>ManualSkilled</li>
+          <li>Violent</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <ComfyTemperatureMax>12</ComfyTemperatureMax>
+          <ComfyTemperatureMin>-12</ComfyTemperatureMin>
+          <Vulnerability>1</Vulnerability>
+          <SexFrequency>1</SexFrequency>
+          <EM_Milk_Amount_Factor MayRequire="akaster.equalmilking">2</EM_Milk_Amount_Factor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.9</setMax>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.4</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01</severityPerDay>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
+        <hediffsAtSeverities>
+          <HappySlaveC>1~1.999</HappySlaveC>
+          <AnimalMind>1~1.999</AnimalMind>
+        </hediffsAtSeverities>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HappySlaveC</defName>
+    <label>happy cow</label>
+    <description>This cow is happy and enjoys it's new life. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveHediffsInRange">
+        <range>12</range>
+        <hideMoteWhenNotDrafted>true</hideMoteWhenNotDrafted>
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>true</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetColonists>true</onlyTargetColonists>
+        </targetingParameters>
+        <hediff>seeingcow</hediff>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>cowcollared</defName>
+    <label>collared</label>
+    <description>The cow bell reminds this pet of their place. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_cow</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>pet_doll</defName>
+    <label>dollification training</label>
+    <description>Dollification training renders a pawn an empty, poseable, sex toy. It is a longer process than other forms of training and quite brutal. Masochists love it though. Can be renforced with diet, apparel, or implants. Will fade with time if not reinforced. Primary stats are Vulnerability and Pain resistance.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <maxSeverity>2.5</maxSeverity>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <stages>
+      <li>
+        <label>just started</label>
+      </li>
+      <li>
+        <label>resisting aggressively</label>
+        <minSeverity>0.1</minSeverity>
+        <socialFightChanceFactor>3</socialFightChanceFactor>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <Vulnerability>-0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resisting passively</label>
+        <minSeverity>0.3</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.5</MentalBreakThreshold>
+          <Vulnerability>-0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance breaking</label>
+        <minSeverity>0.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance broken</label>
+        <minSeverity>1</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.4</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>learning</label>
+        <minSeverity>1.2</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.8</Vulnerability>
+          <SexFrequency>0.1</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.98</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>embracing role</label>
+        <minSeverity>1.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>1.5</Vulnerability>
+          <SexFrequency>0.3</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>forgetting humanity</label>
+        <minSeverity>1.8</minSeverity>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>2.2</Vulnerability>
+          <SexFrequency>0.5</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.94</setMax>
+          </li>
+        </capMods>
+        </li>
+        <li>
+        <label>fully trained</label>
+        <minSeverity>2</minSeverity>
+        <painFactor>0.3</painFactor>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <blocksInspirations>true</blocksInspirations>
+        <opinionOfOthersFactor>0</opinionOfOthersFactor>
+        <disablesNeeds>
+          <li>Comfort</li>
+          <li>Beauty</li>
+          <li>Outdoors</li>
+        </disablesNeeds>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>ManualSkilled</li>
+          <li>Violent</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <ComfyTemperatureMax>18</ComfyTemperatureMax>
+          <ComfyTemperatureMin>-18</ComfyTemperatureMin>
+          <Vulnerability>3</Vulnerability>
+          <SexFrequency>0.8</SexFrequency>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.6</setMax>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.2</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.01</severityPerDay>
+      </li>
+      <li Class="EBSGFramework.HediffCompProperties_HediffWhileInSeverityRange">
+        <hediffsAtSeverities>
+          <HappySlaveD>1~1.999</HappySlaveD>
+          <AnimalMind>1~1.999</AnimalMind>
+        </hediffsAtSeverities>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HappySlaveD</defName>
+    <label>Empty doll</label>
+    <description>This doll is empty and there is no thought's in it's head. Nearby masters will be happy to see it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <minSeverity>0</minSeverity>
+    <maxSeverity>1</maxSeverity>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_GiveHediffsInRange">
+        <range>12</range>
+        <hideMoteWhenNotDrafted>true</hideMoteWhenNotDrafted>
+        <targetingParameters>
+          <canTargetBuildings>false</canTargetBuildings>
+          <canTargetAnimals>true</canTargetAnimals>
+          <canTargetMechs>false</canTargetMechs>
+          <onlyTargetColonists>true</onlyTargetColonists>
+        </targetingParameters>
+        <hediff>seeingdoll</hediff>
+      </li>
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>dollcollared</defName>
+    <label>collared</label>
+    <description>The objectification of being asigned an id number helps renforce that the sex doll is sub-human. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_doll</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>pet_pony</defName>
+    <label>pony training</label>
+    <description>Pony training renders a pawn obedient, enduring, and performance-oriented. Can be reinforced with diet, apparel, or implants. Will fade with time if not reinforced. Primary increase is beauty and movement speed.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <maxSeverity>1.5</maxSeverity>
+    <isBad>false</isBad>
+    <tendable>false</tendable>
+    <stages>
+        <li>
+            <label>just started</label>
+        </li>
+      <li>
+        <label>resisting aggressively</label>
+        <minSeverity>0.1</minSeverity>
+        <socialFightChanceFactor>3</socialFightChanceFactor>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <Vulnerability>-0.2</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resisting passively</label>
+        <minSeverity>0.2</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+          <Vulnerability>-0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance breaking</label>
+        <minSeverity>0.3</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+        </statOffsets>
+      </li>
+      <li>
+        <label>resistance broken</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.2</Vulnerability>
+          <Beauty>0.3</Beauty>
+        </statOffsets>
+        </li>
+        <li>
+        <label>learning</label>
+        <minSeverity>0.5</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.3</Vulnerability>
+          <SexFrequency>0.25</SexFrequency>
+          <Beauty>0.5</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.98</setMax>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.05</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>embracing role</label>
+        <minSeverity>0.6</minSeverity>
+        <statOffsets>
+          <Vulnerability>0.5</Vulnerability>
+          <SexFrequency>0.5</SexFrequency>
+          <Beauty>0.8</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.96</setMax>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.10</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>forgetting humanity</label>
+        <minSeverity>0.8</minSeverity>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>0.7</Vulnerability>
+          <SexFrequency>0.75</SexFrequency>
+          <Beauty>1.2</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.94</setMax>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.15</postFactor>
+          </li>
+        </capMods>
+        </li>
+        <li>
+        <label>fully trained</label>
+        <minSeverity>1</minSeverity>
+        <painFactor>0.8</painFactor>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <hungerRateFactorOffset>-0.5</hungerRateFactorOffset>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>Social</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>0.9</Vulnerability>
+          <SexFrequency>1</SexFrequency>
+          <Beauty>1.5</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.92</setMax>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.20</postFactor>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.5</postFactor>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>broken mind</label>
+        <minSeverity>1.2</minSeverity>
+        <painFactor>0.5</painFactor>
+        <blocksMentalBreaks>true</blocksMentalBreaks>
+        <hungerRateFactorOffset>-0.75</hungerRateFactorOffset>
+        <disabledWorkTags>
+          <li>Intellectual</li>
+          <li>Social</li>
+          <li>Artistic</li>
+        </disabledWorkTags>
+        <statOffsets>
+          <Vulnerability>1.2</Vulnerability>
+          <SexFrequency>1.5</SexFrequency>
+          <Beauty>2</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.90</setMax>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <postFactor>1.25</postFactor>
+          </li>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.2</postFactor>
+          </li>
+        </capMods>
+        <hediffGivers>
+          <li Class="HediffGiver_Random">
+            <hediff>AnimalMind</hediff>
+            <mtbDays>200</mtbDays>
+            <partsToAffect>
+              <li>Brain</li>
+            </partsToAffect>
+          </li>
+        </hediffGivers>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.03</severityPerDay>
+        <showDaysToRecover>true</showDaysToRecover>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>ponycollared</defName>
+    <label>bridled and collared</label>
+    <description>The bridle and reins remind the pony of their role and facilitate control. May eventually cause a permanent shift in personality.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <stages>
+      <li>
+        <statOffsets>
+          <Vulnerability>0.1</Vulnerability>
+          <Beauty>0.2</Beauty>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Talking</capacity>
+            <postFactor>0.7</postFactor>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+        <hediff>pet_pony</hediff>
+        <severity>0.01</severity>
+        <validSeverities>0.5</validSeverities>
+        <multiplySeverityByParentSeverity>False</multiplySeverityByParentSeverity>
+        <interval>18000</interval>
+      </li>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+    <isBad>false</isBad>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>HappySlavePony</defName>
+    <label>Happy Pony</label>
+    <description>This pony has been broken and trained. It now embraces its role as a show pony.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <minSeverity>0</minSeverity>
+        <label>content pony</label>
+        <becomeVisible>false</becomeVisible>
+      </li>
+      <li>
+        <minSeverity>0.5</minSeverity>
+        <label>happy pony</label>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.015</severityPerDay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>AnimalMind</defName>
+    <label>broken mind</label>
+    <description>They've forgotten who they are.</description>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>0.001</initialSeverity>
+    <stages />
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <comps>
+      <li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+        <skillChanges>
+          <li>
+            <skill>Intellectual</skill>
+            <setPassion>True</setPassion>
+            <passion>None</passion>
+            <skillChange>-20</skillChange>
+          </li>
+          <li>
+            <skill>Sex</skill>
+            <setPassion>True</setPassion>
+            <passion>Major</passion>
+            <skillChange>5</skillChange>
+          </li>
+        </skillChanges>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PawnKindDef>
+    <defName>PetifiedHuman</defName>
+    <label>petified human</label>
+    <race>Human</race>
+    <combatPower>50</combatPower>
+    <itemQuality>Normal</itemQuality>
+    <defaultFactionDef>OutlanderCivil</defaultFactionDef>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+      <li>IndustrialAdvanced</li>
+    </apparelTags>
+  </PawnKindDef>
+
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ 
+  <TraitDef>
+    <defName>MasterDom</defName>
+    <commonality>0.3</commonality>
+    <degreeDatas>
+      <li>
+        <label>Soft Dominant</label>
+        <description>{PAWN_nameDef} likes making others serve them... in a variety of ways.</description>
+        <skillGains>
+          <Social>4</Social>
+        </skillGains>
+        <statOffsets>
+          <MeleeHitChance>1</MeleeHitChance>
+          <MentalBreakThreshold>0.07</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+    <conflictingTraits>
+      <li>MasterDomC</li>
+      <li>Wimp</li>
+      <li>Kind</li>
+    </conflictingTraits>
+  </TraitDef>
+
+  <TraitDef>
+    <defName>MasterDomC</defName>
+    <commonality>0.1</commonality>
+    <degreeDatas>
+      <li>
+        <label>Cruel Dominant</label>
+        <description>{PAWN_nameDef} enjoys violently forcing others serve them... in a variety of cruel ways.</description>
+        <skillGains>
+          <Social>6</Social>
+          <Melee>6</Melee>
+        </skillGains>
+        <statOffsets>
+          <MeleeHitChance>4</MeleeHitChance>
+          <MentalBreakThreshold>0.17</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+    <conflictingTraits>
+      <li>MasterDom</li>
+      <li>Wimp</li>
+      <li>Kind</li>
+      <li>Masochist</li>
+    </conflictingTraits>
+  </TraitDef>
+
+</Defs>
+
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+
+  <ThoughtDef>
+    <defName>AteKibbleP</defName>
+    <showBubble>true</showBubble>
+    <icon>Things/Mote/ThoughtSymbol/Food</icon>
+    <durationDays>1</durationDays>
+    <nullifyingHediffs>
+      <li>HappySlaveP</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+          <li>Masochist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>ate dog food</label>
+        <description>I had to eat animal food. It's like I don't get to be human any more.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>AteKibbleK</defName>
+    <showBubble>true</showBubble>
+    <icon>Things/Mote/ThoughtSymbol/Food</icon>
+    <durationDays>1</durationDays>
+    <nullifyingHediffs>
+      <li>HappySlaveK</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+          <li>Masochist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>ate cat food</label>
+        <description>I had to eat animal food. It's like I don't get to be human any more.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>AteKibbleC</defName>
+    <showBubble>true</showBubble>
+    <icon>Things/Mote/ThoughtSymbol/Food</icon>
+    <durationDays>1</durationDays>
+    <nullifyingHediffs>
+      <li>HappySlaveC</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+          <li>Masochist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>ate hay</label>
+        <description>I had to eat animal food. It's like I don't get to be human any more.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>AteKibblePony</defName>
+    <showBubble>true</showBubble>
+    <icon>Things/Mote/ThoughtSymbol/Food</icon>
+    <durationDays>1</durationDays>
+    <nullifyingHediffs>
+      <li>HappySlavePony</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+          <li>Masochist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>ate pony oats</label>
+        <description>I had to eat animal feed. It's like I don't get to be human any more.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Positive thoughts for lieges with pet concubines -->
+  <ThoughtDef>
+    <defName>LiegeOfTrainedPetConcubine</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1.0</durationDays>
+    <stackLimit>10</stackLimit>
+    <stackedEffectMultiplier>0.8</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>trained pet concubine</label>
+        <description>My pet concubine {0} is well-trained and obedient. Their submission brings me great satisfaction.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Thoughts for concubine pets about their training -->
+  <ThoughtDef>
+    <defName>ConcubinePetSubmission</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>2.0</durationDays>
+    <stackLimit>5</stackLimit>
+    <stackedEffectMultiplier>0.9</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>broken and owned</label>
+        <description>I belong to my master completely. My training has made me their perfect pet.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+    <nullifyingTraits>
+      <li>Masochist</li>
+    </nullifyingTraits>
+  </ThoughtDef>
+
+</Defs>
+
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ 
+ <ThoughtDef>
+    <defName>PupThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doggy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>Pet Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Anger</label>
+        <description>Fuck you people, you are crazy I am not doing this!</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Shock</label>
+        <description>This isn't happening... None of this is real...</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Sadness</label>
+        <description>But I don't want this... They can't keep making me. Can they?</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet depression</label>
+        <description>There is nothing to do but give up...</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Learning</label>
+        <description>It's easier to just play along.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Puppy Learning</label>
+        <description>If I make them happy, maybe they will keep petting me!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Puppy Learning</label>
+        <description>Belly rubs are nice! Why was I ever against this?</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>Puppy</label>
+        <description>WOOF! WOOF!</description>
+        <baseMoodEffect>14</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>PupThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doggy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Pet Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Braty</label>
+        <description>Ha ha! You're gonna have to make me do it. :3</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Slightly Braty</label>
+        <description>I guess I can behave a little... sometimes.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Becoming Tame</label>
+        <description>Ok ok. I'll try and be good :3</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Tamed</label>
+        <description>I'll be good now, really I promise!</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Learning</label>
+        <description>Yes treat me like your little pet!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Puppy Learning</label>
+        <description>Yes treat me like a dirty dog! I deserve it!</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Puppy Learning</label>
+        <description>Belly rubs are fine, but can we play more naughty games?</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>Horny Puppy</label>
+        <description>WOOF! WOOF! ;3</description>
+        <baseMoodEffect>18</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>PupThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doggy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>NO</label>
+        <description>Not happening, fuck off.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>No NO!</label>
+        <description>I'm a top! This isn't how this works!</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fuck You</label>
+        <description>Fuck you... If I just don't do anything I win!</description>
+        <baseMoodEffect>-18</baseMoodEffect>
+      </li>
+      <li>
+        <label>Stop...</label>
+        <description>This will never work... why are you doing this?</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>KatThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_kitty</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>Pet Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Anger</label>
+        <description>Fuck you people, you are crazy I am not doing this!</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Shock</label>
+        <description>This isn't happening... None of this is real...</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Sadness</label>
+        <description>But I don't want this... They can't keep making me. Can they?</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet depression</label>
+        <description>There is nothing to do but give up...</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Learning</label>
+        <description>It's easier to just play along.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Kitty Learning</label>
+        <description>If I make them happy, maybe they will keep brushing me!</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Kitty Learning</label>
+        <description>You are all actually so nice... Just don't leave me!</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>Kitty</label>
+        <description>Purrrr...</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>KatThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_kitty</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Pet Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Braty</label>
+        <description>Ha ha! You're gonna have to make me do it. :3</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Slightly Braty</label>
+        <description>I guess I can behave a little... sometimes.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Becoming Tame</label>
+        <description>Ok ok. I'll try and be good :3</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Tamed</label>
+        <description>I'll be good now, really I promise!</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Pet Learning</label>
+        <description>Yes treat me like your little pet!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Kitty Learning</label>
+        <description>If I nibble your ear will you fuck me again?</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Kitty Learning</label>
+        <description>I should have lived like this all along... I just rub against someone leg everytime I'm horny. No talking required!</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+      <li>
+        <label>Horny Kitty</label>
+        <description>Purrrr... ;3</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>KatThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_kitty</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>NO</label>
+        <description>Not happening, fuck off.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>No NO!</label>
+        <description>I'm a top! This isn't how this works!</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fuck You</label>
+        <description>Fuck you... If I just don't do anything I win!</description>
+        <baseMoodEffect>-18</baseMoodEffect>
+      </li>
+      <li>
+        <label>Stop...</label>
+        <description>This will never work... why are you doing this?</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>CowThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_cow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>Animal Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Anger</label>
+        <description>Fuck you people, you are crazy I am not eating hay!</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Shock</label>
+        <description>This isn't happening... None of this is real...</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Sadness</label>
+        <description>But I don't want this... They can't keep making me. Can they?</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal depression</label>
+        <description>There is nothing to do but give up and let them milk me...</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Learning</label>
+        <description>It's easier to just play along.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Cow Learning</label>
+        <description>The hay is actually pretty good once your used to it.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Cow Learning</label>
+        <description>God... Getting milked feels really good. I'm getting wet again just thinking about it.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>Dumb Cow</label>
+        <description>Moooo!</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>CowThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_cow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Pet Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Braty</label>
+        <description>Ha ha! You're gonna have to make me do it. :3</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Slightly Braty</label>
+        <description>I guess I can behave a little... sometimes.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Becoming Tame</label>
+        <description>Ok ok. I'll try and be good if you keep milking me. :3</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Tamed</label>
+        <description>I'll be good now, really I promise!</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Animal Learning</label>
+        <description>Yes treat me like a filithy animal!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Cow Learning</label>
+        <description>I'll make lots of milk for you! I'm trying hard see!</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Cow Learning</label>
+        <description>It's like heaven, all I do is stand around and get used...</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+      <li>
+        <label>Dumb Horny Cow</label>
+        <description>Moo!... ;3</description>
+        <baseMoodEffect>70</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>CowThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_cow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>NO</label>
+        <description>Not happening, fuck off.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>No NO!</label>
+        <description>I'm a top! This isn't how this works!</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fuck You</label>
+        <description>Fuck you... If I just don't do anything I win!</description>
+        <baseMoodEffect>-18</baseMoodEffect>
+      </li>
+      <li>
+        <label>Stop...</label>
+        <description>This will never work... why are you doing this?</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>DollThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>Object Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Anger</label>
+        <description>Fuck you people! You can't do this to me! I'm a person!</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Shock</label>
+        <description>This isn't happening... None of this is real... Just make it stop...</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Sadness</label>
+        <description>Please just stop... please I can't take this...</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object depression</label>
+        <description>*weak sobs*</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Learning</label>
+        <description>I'm trying not to cry! I just can't!</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>Doll Learning</label>
+        <description>See I'm doing better! Just hit me softer please! I'll do anything!</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Doll Nearly Broken</label>
+        <description>I... I think... I don't know...</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Lifeless Doll</label>
+        <description>...</description>
+        <baseMoodEffect>100</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>DollThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Object Shock</label>
+        <description>Wait you want me to do what?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Braty</label>
+        <description>When I disobay you hurt me more? Intresting...</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Braty</label>
+        <description>Ohhh... yeessss, whatever you want!</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object resistance</label>
+        <description>I don't know... I kinda like making you hit me :3</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Trying</label>
+        <description>Fuck! I'll try harder, just please let me cum!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Object Learning</label>
+        <description>Ok your right... This way is better, I'll obey!</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>Doll Learning</label>
+        <description>I can take it! Give me more please, please! All of it! Everything!</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>Doll Nearly Broken</label>
+        <description>I... I want... I want more... make me cum please...</description>
+        <baseMoodEffect>23</baseMoodEffect>
+      </li>
+      <li>
+        <label>Sex Crazy Fuck Toy</label>
+        <description>Mmhhh...</description>
+        <baseMoodEffect>200</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>DollThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>pet_doll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>NO</label>
+        <description>Not happening, fuck off.</description>
+        <baseMoodEffect>-50</baseMoodEffect>
+      </li>
+      <li>
+        <label>No NO!</label>
+        <description>I'm a top! This isn't how this works!</description>
+        <baseMoodEffect>-50</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fuck You</label>
+        <description>Fuck you... If I just don't do anything I win!</description>
+        <baseMoodEffect>-40</baseMoodEffect>
+      </li>
+      <li>
+        <label>Stop...</label>
+        <description>This will never work... why are you doing this?</description>
+        <baseMoodEffect>-35</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-25</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-25</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-16</baseMoodEffect>
+      </li>
+      <li>
+        <label>I Don't Want this</label>
+        <description>Someday... someday I'll get my revenge!</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>resentful doll</label>
+        <description>...</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ 
+ <ThoughtDef>
+    <defName>HappyPThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingpuppy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveP</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Seeing Puppy</label>
+        <description>Are they really happy like this?</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyPThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingpuppy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Happy Puppy</label>
+        <description>Awwee what a cute puppy... Wish it was me though.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyPThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingpuppy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Happy Puppy</label>
+        <description>What a good dog. I'm glad their happy.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyPThoughtDomC</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingpuppy</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Saw Puppy</label>
+        <description>Not bad. They should be trying harder though... Maybe they need encouragement.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyKThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcat</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveK</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Seeing Kitty</label>
+        <description>I'm not turned on by this. No really I swear.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyKThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcat</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Cute Kitty</label>
+        <description>Awwee what a cute kitty... Am I aloud to act like this too?</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyKThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcat</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Cute Kitty</label>
+        <description>They are so cute. It makes me feel all warm inside.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyKThoughtDomC</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcat</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Saw Kitty</label>
+        <description>Hmmh... They are almost to content... maybe I should get them somthing more uncomfortable.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyCThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveC</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Seeing Cow</label>
+        <description>Did they just... moo?</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyCThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Hot Cow</label>
+        <description>I don't know why but looking at them is turning me on... Maybe I do know why...</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyCThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Happy Cow</label>
+        <description>They look so simple and happy now.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyCThoughtDomC</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingcow</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Saw Cow</label>
+        <description>What utter perfection. They look so much nicer as dumb fuckin animals.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyDThought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingdoll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <nullifyingTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+      <li>MasterDom</li>
+      <li>MasterDomC</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>HappySlaveD</li>
+    </nullifyingHediffs>
+    <stages>
+      <li>
+        <label>Seeing Doll</label>
+        <description>Is that even still a person?</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyDThoughtHorny</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingdoll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>Masochist</li>
+	  <li>Nymphomaniac</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Saw Doll</label>
+        <description>Holy shit someone do that too me please!</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyDThoughtDom</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingdoll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDom</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Saw Doll</label>
+        <description>At least they are used to it now.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+ <ThoughtDef>
+    <defName>HappyDThoughtDomC</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>seeingdoll</hediff>
+    <stackLimit>1</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+	<requiredTraits>
+      <li>MasterDomC</li>
+      <li>Rapist</li>
+	</requiredTraits>
+    <stages>
+      <li>
+        <label>Perfect Doll</label>
+        <description>What a perfect little sex toy... Now they only exist to please me as it should be.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>
+
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>PetPlay</defName>
+    <label>Petification</label>
+    <generalTitle>Pet and slave training research projects</generalTitle>
+    <generalDescription>Unlock new technologies by researching at a research bench. You can only have one active project at a time.</generalDescription>
+  </ResearchTabDef>
+
+
+<ResearchProjectDef>
+    <defName>PRPuppy</defName>
+    <label>Basic Puppy Training</label>
+    <description>Develop basic techniques for pet puppy training and discipline.</description>
+    <tab>PetPlay</tab>
+    <baseCost>400</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>0.0</researchViewX>
+    <researchViewY>0.0</researchViewY>
+    </ResearchProjectDef>
+
+<ResearchProjectDef>
+    <defName>PRKitten</defName>
+    <label>Basic Kitty Training</label>
+    <description>Develop basic techniques for pet kitty training and care.</description>
+    <tab>PetPlay</tab>
+    <baseCost>450</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>2.0</researchViewX>
+    <researchViewY>0.0</researchViewY>
+    </ResearchProjectDef>
+
+<ResearchProjectDef>
+    <defName>PRCow</defName>
+    <label>Basic Cow Training</label>
+    <description>Develop advanced techniques for pet cow training and husbandry.</description>
+    <tab>PetPlay</tab>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>1.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+    </ResearchProjectDef>
+
+<ResearchProjectDef>
+    <defName>PRDoll</defName>
+    <label>Basic Doll Training</label>
+    <description>Develop basic techniques for sex doll training and modification.</description>
+    <tab>PetPlay</tab>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>1.0</researchViewX>
+    <researchViewY>3.0</researchViewY>
+    </ResearchProjectDef>
+
+<ResearchProjectDef>
+    <defName>PRPony</defName>
+    <label>Basic Pony Training</label>
+    <description>Develop techniques for pony training emphasizing endurance, obedience, and performance.</description>
+    <tab>PetPlay</tab>
+    <baseCost>550</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>3.0</researchViewX>
+    <researchViewY>1.5</researchViewY>
+    </ResearchProjectDef>
+
+</Defs>
